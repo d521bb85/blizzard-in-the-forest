@@ -98,7 +98,7 @@ canvas {
   text-shadow: var(--m) var(--m) 0 rgba(8, 8, 8, 0.9), 0 0 10px rgba(0, 0, 0, 0.35);
 }
 
-/* Site links: centred at the bottom on the title and end screens. */
+/* Site link: centred at the bottom on the title and end screens. */
 #credits {
   position: fixed;
   left: 0;
@@ -124,13 +124,9 @@ body.failed #credits {
   transition: opacity 1.6s ease, visibility 0s linear 0s;
 }
 
-/* Set by the script when centring would land the links on a half pixel. */
+/* Set by the script when centring would land the link on a half pixel. */
 #credits.nudge {
   padding-left: 1px;
-}
-
-#credits nav {
-  display: flex;
 }
 
 #credits a {
