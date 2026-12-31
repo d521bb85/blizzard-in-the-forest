@@ -145,10 +145,10 @@ const notes = document.querySelectorAll<HTMLElement>("#ending [data-ending]");
 let ending: Ending = "first";
 let focusTimer: Later | null = null;
 
-// The same evening out as for the hints, for the centred site link.
+// The same evening out as for the hints, for the centred links.
 const credits = document.getElementById("credits") as HTMLElement;
-const creditLink = credits.querySelector("a") as HTMLElement;
-const snapCredits = () => snapEven(credits, creditLink);
+const creditLinks = credits.querySelector("nav") as HTMLElement;
+const snapCredits = () => snapEven(credits, creditLinks);
 window.addEventListener("resize", snapCredits);
 document.fonts?.ready.then(snapCredits);
 
